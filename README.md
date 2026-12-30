@@ -1,5 +1,8 @@
 # Peekly — Fast Rust Image Viewer & Comic Reader for Windows, macOS, and Linux
 
+> [!WARNING]
+> Peekly is still in active early development and is not ready for general use. If you just need an image viewer, pick a mature one for now.
+
 > A lightweight, cross-platform Honeyview alternative for browsing images and reading CBZ/CBR comics in memory, with archives opened straight from RAM and nothing unpacked to disk.
 
 **Peekly** is a cross-platform desktop image viewer and comic book reader written in Rust. It brings the fast, distraction-free browsing feel of Honeyview — a lightweight Windows image viewer that is no longer maintained — to Windows, macOS, and Linux, with the same keyboard shortcuts and interaction logic on every platform.
